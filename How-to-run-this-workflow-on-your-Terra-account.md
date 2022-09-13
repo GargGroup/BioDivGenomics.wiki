@@ -12,7 +12,7 @@
 ## Step 3. Upload your test data.
 
 1. Click the "DATA" menu. Click the "OTHER DATA" - "Files" link, and click the "UPLOAD" button. Upload the 3 files: `test.hifi.fastq`, `test.hic.R1.fastq`, `test.hic.R2.fastq` at the [input directory](https://github.com/GargGroup/BioDivGenomics/tree/main/input).
-2. Click the uploaded 3 file one by one, you see the Terminal download command: "gsutil cp gs://fc-XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXX/test.hic.R1.fastq .". Then note the URLs. These are your Google Storage URLs. Terra is using Google Cloud.
+2. Click the uploaded 3 file one by one, you see the Terminal download command: such as "gsutil cp gs://fc-XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXX/test.hifi.fastq .". Then note the 3 URLs. These are your Google Storage URLs. Terra is using Google Cloud.
     ```
     gs://fc-XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXX/test.hifi.fastq
     gs://fc-XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXX/test.hic.R1.fastq
