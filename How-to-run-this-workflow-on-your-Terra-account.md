@@ -35,7 +35,7 @@
 9. You see 3 icon links on the links column. The important one is 3 lines icon ("Job Manager"). If you have an error, you see the error message there.
 10. If the job succeeded, go to the "DATA" - "TABLES" - "sample" link. See the data line you used, you see the new columns are added, and the file name and link to download. Click the file name link, and click the "DOWNLOAD FOR ..." button to download the file. Note when you download the `*.tar.gz` file, we confirmed the file name is renamed to the `*.tar.tar`. In this case, you can rename the `*.tar.tar` to the `*.tar.gz` again. and can use it with the `tar` command.
 
-
+**If you have any questions, you can email Terra support: `support@terra.bio`.**
 
 
 
