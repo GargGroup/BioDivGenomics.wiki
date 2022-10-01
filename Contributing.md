@@ -25,7 +25,7 @@ $ sudo apt install python3-pytest python3-pytest-xdist
 on Fedora Linux,
 
 ```
-$ sudo apt install python3-pytest python3-pytest-xdist
+$ sudo dnf install python3-pytest python3-pytest-xdist
 ```
 
 If you don't have the root permission, you can install the PyPI packages.
