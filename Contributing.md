@@ -31,7 +31,7 @@ $ sudo dnf install python3-pytest python3-pytest-xdist
 If you don't have the root permission, you can install the PyPI packages.
 
 ```
-$ pip3 install --user apt install pytest pytest-xdist
+$ pip3 install --user pytest pytest-xdist
 ```
 
 Then run the test.
